@@ -41,8 +41,8 @@ export interface Project {
 export interface Research {
   title: string;
   description: string;
-  highlights: string[];
-  publication?: WebUrl;
+  metrics: { label: string; value: string }[];
+  verifiedPublicationUrl?: WebUrl;
 }
 
 export const profile: Profile = {
@@ -159,12 +159,11 @@ export const projects: Project[] = [
 
 export const research: Research = {
   title: "Perbandingan Kinerja Model Transformer Berbahasa Indonesia pada Analisis Sentimen Komentar YouTube Penutupan Selat Hormuz",
-  description: "A comparative study evaluating IndoBERT, IndoRoBERTa, and IndoBERTweet for Indonesian sentiment analysis, including the application of class weighting and regularization techniques to address class imbalance.",
-  highlights: [
-    "10,990 preprocessed YouTube comments",
-    "Comparison of three Indonesian Transformer models",
-    "Class imbalance handling",
-    "Best accuracy of approximately 90%",
-    "Best Macro F1-score of approximately 90%",
+  description: "This study compares how IndoBERT, IndoRoBERTa, and IndoBERTweet classify sentiment in Indonesian YouTube comments about the closure of the Strait of Hormuz. It uses class weighting and regularization to address class imbalance.",
+  metrics: [
+    { label: "Preprocessed YouTube comments", value: "10,990" },
+    { label: "Transformer models compared", value: "3" },
+    { label: "Best accuracy", value: "≈90%" },
+    { label: "Best macro F1-score", value: "≈90%" },
   ],
 };

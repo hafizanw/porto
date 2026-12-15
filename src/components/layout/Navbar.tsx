@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import ThemeToggle from "@/components/ui/ThemeToggle";
 
-export default function Navbar({ email }: { email: string }) {
+export default function Navbar() {
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
 
@@ -52,7 +52,7 @@ export default function Navbar({ email }: { email: string }) {
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
-          <a href={`mailto:${email}`}>Contact</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
