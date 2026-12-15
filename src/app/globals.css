@@ -1,5 +1,51 @@
 @import "tailwindcss";
 
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.wrapper {
+  width: min(88%, 75rem);
+  margin-inline: auto;
+}
+
+.hero {
+  min-height: calc(100svh - 4.3125rem);
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    min-height: calc(100svh - 5.3125rem);
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 4px;
+}
+
+nav > :is(a, button) {
+  @apply flex min-h-11 items-center text-muted hover:text-foreground;
+}
+
+nav > [aria-current] {
+  @apply text-foreground;
+}
+
+.social-link {
+  @apply grid size-11 place-items-center rounded-full hover:bg-surface;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
