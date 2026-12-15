@@ -13,7 +13,7 @@ export default function Experience() {
         {experience.map(({ position, company, period, responsibilities }) => (
           <li
             key={position}
-            className="relative pb-12 pl-6 last:pb-0 before:absolute before:top-2.5 before:bottom-0 before:left-0 before:w-px before:bg-border last:before:hidden sm:pl-8"
+            className="relative pb-12 pl-6 last:pb-0 before:absolute before:top-2.5 before:-bottom-2.5 before:left-0 before:w-px before:bg-border last:before:hidden sm:pl-8"
           >
             <p className="text-sm font-medium text-muted tabular-nums">
               <span aria-hidden className="absolute top-1.5 -left-1 size-2.25 rounded-full bg-foreground" />

@@ -56,7 +56,10 @@ export const profile: Profile = {
     "Currently, I'm working as a Web Developer and Quality Assurance Intern at UIINET — PT Global Prima Utama, contributing to the development and quality improvement of hospital information systems.",
     "I enjoy learning new technologies, solving complex problems, and developing applications that deliver practical value to users.",
   ],
-  socials: {},
+  socials: {
+    github: "https://github.com/hafizanw",
+    linkedin: "https://linkedin.com/in/hafizanw",
+  },
 };
 
 export const education = {

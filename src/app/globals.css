@@ -1,12 +1,48 @@
 @import "tailwindcss";
 
 html {
-  scroll-padding-top: 5.5rem;
+  scrollbar-gutter: stable;
+  scroll-padding-top: 4.3125rem;
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+
+  .hero > div,
+  .hero > img {
+    animation: hero-enter 450ms ease-out backwards;
+  }
+
+  .hero > img {
+    animation-delay: 90ms;
+  }
+
+  body, header, nav, main > section, footer, dialog, a, button, p, li, dt, dd,
+  .project-card > div:first-child {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, opacity 150ms ease;
+  }
+
+  .project-card > div:first-child img {
+    transition: scale 260ms ease-out;
+  }
+
+  .project-card:has(button[aria-haspopup]:focus-visible) > div:first-child img {
+    scale: 1.025;
+  }
+
+  @media (hover: hover) {
+    .project-card:has(button[aria-haspopup]:hover) > div:first-child img {
+      scale: 1.025;
+    }
   }
 }
 
@@ -20,6 +56,10 @@ html {
 }
 
 @media (min-width: 48rem) {
+  html {
+    scroll-padding-top: 5.3125rem;
+  }
+
   .hero {
     min-height: calc(100svh - 5.3125rem);
   }
@@ -34,12 +74,32 @@ button {
   outline-offset: 4px;
 }
 
-nav > :is(a, button) {
+nav > a {
   @apply flex min-h-11 items-center text-muted hover:text-foreground;
 }
 
 nav > [aria-current] {
   @apply text-foreground;
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-thickness: 2px;
+}
+
+nav a:focus-visible,
+.social-link:focus-visible,
+header button:focus-visible {
+  outline-offset: 1px;
+}
+
+button.project-link:focus-visible::after {
+  outline: 2px solid var(--foreground);
+  outline-offset: 5px;
+  border-radius: 0.5rem;
+}
+
+button.project-link:focus-visible {
+  outline: none;
+  text-decoration: underline;
 }
 
 .social-link {

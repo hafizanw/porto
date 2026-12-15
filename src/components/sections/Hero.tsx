@@ -13,7 +13,7 @@ export default function Hero() {
         <h1 className="mt-4 text-[clamp(2.5rem,13.6vw,5rem)] leading-[1.04] font-bold tracking-[-0.055em] md:text-[clamp(3.25rem,7.35vw,6.5rem)]">
           {profile.name}.
         </h1>
-        <p className="mt-4 text-[clamp(1.25rem,5vw,1.65rem)] leading-tight font-semibold tracking-[-0.045em] text-balance md:text-[clamp(1.125rem,2.1vw,1.875rem)]">
+        <p className="mt-4 text-[clamp(1.125rem,5vw,1.65rem)] leading-snug font-semibold tracking-[-0.04em] text-balance md:text-[clamp(1.125rem,2.1vw,1.875rem)] md:leading-tight">
           {profile.role}
         </p>
         <p className="mt-6 max-w-[26em] text-base leading-relaxed tracking-[-0.012em] text-muted lg:text-lg">
@@ -22,7 +22,7 @@ export default function Hero() {
         <p className="mt-5 flex items-center gap-2 text-sm tracking-tight text-muted lg:text-base">
           <MapPin size={17} aria-hidden /> Based in {profile.location}.
         </p>
-        <div className="mt-9 flex flex-wrap items-center gap-3 lg:mt-11">
+        <div className="mt-9 flex flex-wrap items-center gap-2 min-[420px]:gap-3 lg:mt-11">
           <a href="#projects" className="flex min-h-12 items-center gap-4 rounded-md bg-foreground px-5 text-[0.9375rem] font-medium text-background hover:opacity-85">
             View My Work <ArrowUpRight size={18} aria-hidden />
           </a>
@@ -31,8 +31,9 @@ export default function Hero() {
               Download CV <Download size={17} aria-hidden />
             </a>
           )}
-          <span className="ml-2 h-6 w-px bg-border" />
-          <SocialLinks />
+          <div className="flex items-center min-[420px]:before:mr-3 min-[420px]:before:ml-2 min-[420px]:before:h-6 min-[420px]:before:w-px min-[420px]:before:bg-border">
+            <SocialLinks />
+          </div>
         </div>
       </div>
       <Image

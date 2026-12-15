@@ -8,6 +8,7 @@ import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
 import Research from "@/components/sections/Research";
 import TechStack from "@/components/sections/TechStack";
+import SectionMotion from "@/components/ui/SectionMotion";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <SectionMotion />
     </>
   );
 }
