@@ -1,0 +1,131 @@
+type WebUrl = `https://${string}`;
+
+export interface Profile {
+  name: string;
+  role: string;
+  location: string;
+  email: string;
+  introduction: string;
+  about: string[];
+  photo?: string;
+  cv?: string;
+  socials: Partial<Record<"github" | "linkedin" | "instagram", WebUrl>>;
+}
+
+export interface Experience {
+  position: string;
+  company: string;
+  period: string;
+  responsibilities: string[];
+}
+
+export interface Project {
+  slug: string;
+  title: string;
+  category: string;
+  description: string;
+  technologies: string[];
+  image?: string;
+  repository?: WebUrl;
+  demo?: WebUrl;
+}
+
+export interface Research {
+  title: string;
+  description: string;
+  highlights: string[];
+  publication?: WebUrl;
+}
+
+export const profile: Profile = {
+  name: "Hafiz Anwar",
+  role: "Software Developer & Data Enthusiast",
+  location: "Yogyakarta, Indonesia",
+  email: "Hafizanwar30@gmail.com",
+  introduction: "Building functional digital experiences and turning data into meaningful insights.",
+  about: [
+    "I'm an Informatics student at Universitas Amikom Yogyakarta with a strong interest in software development, data analytics, and machine learning.",
+    "Currently, I'm working as a Web Developer and Quality Assurance Intern at UIINET — PT Global Prima Utama, contributing to the development and quality improvement of hospital information systems.",
+    "I enjoy learning new technologies, solving complex problems, and developing applications that deliver practical value to users.",
+  ],
+  socials: {},
+};
+
+export const education = {
+  institution: "Universitas Amikom Yogyakarta",
+  degree: "Bachelor's Degree in Informatics",
+};
+
+export const experience: Experience[] = [
+  {
+    position: "Web Developer & Quality Assurance Intern",
+    company: "UIINET — PT Global Prima Utama",
+    period: "2026 – Present",
+    responsibilities: [
+      "Contribute to the development and customization of the Hospital Management Information System (SIMRS) at Bukit Manoreh Hospital, Magelang.",
+      "Perform functional testing and quality assurance.",
+      "Conduct direct user interviews to identify requirements and operational challenges.",
+      "Implement system improvements based on user requirements.",
+    ],
+  },
+  {
+    position: "Teaching Assistant",
+    company: education.institution,
+    period: "2024 – Present",
+    responsibilities: [
+      "Assist lecturers in conducting practical learning sessions.",
+      "Support students in understanding technical concepts.",
+      "Help students resolve programming-related problems.",
+    ],
+  },
+];
+
+export const techStack = {
+  "Backend & Database": ["PHP", "Laravel", "Phalcon", "MySQL"],
+  Frontend: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "React"],
+  "Data & Machine Learning": ["Python", "Pandas", "TensorFlow", "PyTorch", "Scikit-learn"],
+  "Tools & Development": ["Git", "GitHub", "Docker", "Figma"],
+};
+
+export const projects: Project[] = [
+  {
+    slug: "laporskuy",
+    title: "LaporSkuy",
+    category: "Web Application",
+    description: "A campus complaint management system designed to streamline student feedback, complaint submissions, and issue tracking.",
+    technologies: ["Laravel", "MySQL", "Python"],
+  },
+  {
+    slug: "kulakanku",
+    title: "Kulakanku",
+    category: "Point of Sale",
+    description: "A point-of-sale and inventory management application designed to simplify retail transactions, product management, and business operations.",
+    technologies: ["Laravel", "React", "MySQL"],
+  },
+  {
+    slug: "sakubumi",
+    title: "SakuBumi",
+    category: "AI Travel & Budget Planner",
+    description: "A travel planning application designed to help users organize trips, manage travel budgets, and explore AI-assisted recommendations.",
+    technologies: ["Laravel", "React", "Tailwind CSS"],
+  },
+  {
+    slug: "indonesian-sentiment-analysis",
+    title: "Indonesian Sentiment Analysis",
+    category: "Machine Learning & Research",
+    description: "A comparative study of Indonesian Transformer models for sentiment analysis of YouTube comments discussing the closure of the Strait of Hormuz.",
+    technologies: ["Python", "NLP", "IndoBERT", "IndoRoBERTa", "IndoBERTweet"],
+  },
+];
+
+export const research: Research = {
+  title: "Perbandingan Kinerja Model Transformer Berbahasa Indonesia pada Analisis Sentimen Komentar YouTube Penutupan Selat Hormuz",
+  description: "A comparative study evaluating IndoBERT, IndoRoBERTa, and IndoBERTweet for Indonesian sentiment analysis, including the application of class weighting and regularization techniques to address class imbalance.",
+  highlights: [
+    "10,990 preprocessed YouTube comments",
+    "Comparison of three Indonesian Transformer models",
+    "Class imbalance handling",
+    "Best accuracy of approximately 90%",
+    "Best Macro F1-score of approximately 90%",
+  ],
+};
