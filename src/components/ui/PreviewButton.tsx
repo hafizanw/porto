@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 
 interface PreviewProps {
-  section: "About" | "Experience" | "Projects";
+  section: "Experience" | "Projects";
   children?: ReactNode;
   className?: string;
 }

@@ -50,7 +50,7 @@ export default function Navbar({ email }: { email: string }) {
           className={`${open ? "flex" : "hidden"} absolute inset-x-0 top-full max-h-[calc(100dvh-4.25rem)] flex-col overflow-y-auto border-b border-border bg-background px-[6%] py-4 text-[0.9375rem] font-medium md:static md:flex md:max-h-none md:flex-row md:gap-7 md:overflow-visible md:border-0 md:p-0 lg:gap-9`}
         >
           <a href="#home" aria-current="page">Home</a>
-          <PreviewButton section="About" />
+          <a href="#about">About</a>
           <PreviewButton section="Experience" />
           <PreviewButton section="Projects" />
           <a href={`mailto:${email}`}>Contact</a>

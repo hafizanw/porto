@@ -1,3 +1,9 @@
+import {
+  siBootstrap, siCss, siDocker, siFigma, siGit, siGithub, siHtml5,
+  siJavascript, siLaravel, siMysql, siPandas, siPhp, siPython,
+  siPytorch, siReact, siScikitlearn, siTailwindcss, siTensorflow,
+} from "simple-icons";
+
 type WebUrl = `https://${string}`;
 
 export interface Profile {
@@ -81,10 +87,33 @@ export const experience: Experience[] = [
 ];
 
 export const techStack = {
-  "Backend & Database": ["PHP", "Laravel", "Phalcon", "MySQL"],
-  Frontend: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "React"],
-  "Data & Machine Learning": ["Python", "Pandas", "TensorFlow", "PyTorch", "Scikit-learn"],
-  "Tools & Development": ["Git", "GitHub", "Docker", "Figma"],
+  "Backend & Database": [
+    { name: "PHP", icon: siPhp },
+    { name: "Laravel", icon: siLaravel },
+    { name: "Phalcon", icon: "/images/phalcon.svg" },
+    { name: "MySQL", icon: siMysql },
+  ],
+  Frontend: [
+    { name: "HTML", icon: siHtml5 },
+    { name: "CSS", icon: siCss },
+    { name: "JavaScript", icon: siJavascript },
+    { name: "Bootstrap", icon: siBootstrap },
+    { name: "Tailwind CSS", icon: siTailwindcss },
+    { name: "React", icon: siReact },
+  ],
+  "Data & Machine Learning": [
+    { name: "Python", icon: siPython },
+    { name: "Pandas", icon: siPandas },
+    { name: "TensorFlow", icon: siTensorflow },
+    { name: "PyTorch", icon: siPytorch },
+    { name: "Scikit-learn", icon: siScikitlearn },
+  ],
+  "Tools & Development": [
+    { name: "Git", icon: siGit },
+    { name: "GitHub", icon: siGithub },
+    { name: "Docker", icon: siDocker },
+    { name: "Figma", icon: siFigma },
+  ],
 };
 
 export const projects: Project[] = [

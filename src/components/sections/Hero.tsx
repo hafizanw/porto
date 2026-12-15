@@ -6,7 +6,7 @@ import { profile } from "@/data/portfolio";
 
 export default function Hero() {
   return (
-    <main id="home" className="wrapper hero grid items-center gap-10 py-12 md:grid-cols-[53%_47%] md:gap-0 md:pt-20 md:pb-[14vh]">
+    <section id="home" className="wrapper hero grid items-center gap-10 py-12 md:grid-cols-[53%_47%] md:gap-0 md:pt-20 md:pb-[14vh]">
       <div>
         <p className="flex items-center gap-3 text-lg font-medium tracking-tight md:text-xl">
           <span className="h-px w-9 bg-current" /> Hello, I&apos;m
@@ -47,6 +47,6 @@ export default function Hero() {
           ? "mx-auto aspect-square w-4/5 max-w-96 rounded-md object-cover grayscale"
           : "w-full max-w-xl justify-self-center contrast-105 mix-blend-multiply dark:invert dark:mix-blend-screen"}
       />
-    </main>
+    </section>
   );
 }
