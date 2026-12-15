@@ -1,12 +1,13 @@
 import { X } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import About from "@/components/sections/About";
+import Education from "@/components/sections/Education";
+import Experience from "@/components/sections/Experience";
 import Hero from "@/components/sections/Hero";
 import TechStack from "@/components/sections/TechStack";
-import { experience, profile, projects } from "@/data/portfolio";
+import { profile, projects } from "@/data/portfolio";
 
 const previews = {
-  Experience: experience.map(({ position, company }) => `${position} at ${company}`),
   Projects: projects.map(({ title, category }) => `${title} — ${category}`),
 };
 
@@ -17,7 +18,9 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <Experience />
         <TechStack />
+        <Education />
       </main>
       {Object.entries(previews).map(([title, lines]) => (
         <dialog

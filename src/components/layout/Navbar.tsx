@@ -51,7 +51,7 @@ export default function Navbar({ email }: { email: string }) {
         >
           <a href="#home" aria-current="page">Home</a>
           <a href="#about">About</a>
-          <PreviewButton section="Experience" />
+          <a href="#experience">Experience</a>
           <PreviewButton section="Projects" />
           <a href={`mailto:${email}`}>Contact</a>
         </nav>
