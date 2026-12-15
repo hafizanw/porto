@@ -75,7 +75,7 @@ button {
 }
 
 nav > a {
-  @apply flex min-h-11 items-center text-muted hover:text-foreground;
+  @apply flex min-h-11 min-w-11 items-center text-muted hover:text-foreground;
 }
 
 nav > [aria-current] {
@@ -137,7 +137,7 @@ html:has(dialog[open]) {
 }
 
 @theme inline {
-  --font-sans: "Inter Variable", Arial, sans-serif;
+  --font-sans: var(--font-inter), Arial, sans-serif;
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-foreground: var(--foreground);

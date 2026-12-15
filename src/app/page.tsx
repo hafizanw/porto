@@ -13,8 +13,11 @@ import SectionMotion from "@/components/ui/SectionMotion";
 export default function Home() {
   return (
     <>
+      <a href="#main" className="sr-only focus:fixed focus:top-3 focus:left-4 focus:z-20 focus:not-sr-only focus:rounded-md focus:bg-foreground focus:px-4 focus:py-3 focus:text-background">
+        Skip to content
+      </a>
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1} className="focus:outline-none">
         <Hero />
         <About />
         <Experience />

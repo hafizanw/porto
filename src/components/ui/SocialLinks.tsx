@@ -16,7 +16,13 @@ export default function SocialLinks({ placement = "hero" }: { placement?: "hero"
       )}
       {linkedin && /^https:\/\/(www\.)?linkedin\.com\/in\/[\w%-]+\/?$/.test(linkedin) && (
         <a href={linkedin} aria-label="LinkedIn" className="social-link">
-          <span aria-hidden className="size-5 rounded-xs bg-foreground text-center font-bold leading-5 text-background">in</span>
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden>
+            <rect width="22" height="22" x="1" y="1" rx="2" />
+            <g className="fill-background">
+              <circle cx="6.25" cy="6" r="1.85" />
+              <path d="M4.6 9h3.3v10.4H4.6zM10 9h3.1v1.45a3.55 3.55 0 0 1 3.2-1.72c3.4 0 3.95 2.14 3.95 4.95v5.72H17v-5.08c0-1.2-.02-2.8-1.73-2.8-1.74 0-2.01 1.34-2.01 2.72v5.16H10z" />
+            </g>
+          </svg>
         </a>
       )}
       {placement !== "hero" && instagram && /^https:\/\/(www\.)?instagram\.com\/[\w.]+\/?$/.test(instagram) && (

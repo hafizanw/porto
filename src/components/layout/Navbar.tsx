@@ -51,7 +51,7 @@ export default function Navbar() {
         if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
       }}
     >
-      <div className="wrapper flex h-17 items-center md:h-21">
+      <div className="wrapper flex h-17 items-center md:h-21 md:[reading-flow:flex-visual]">
         <a href="#home" onClick={closeMenu} className="mr-auto flex min-h-11 items-center text-[1.75rem] font-bold tracking-[-0.075em]">
           hafiz.
         </a>
