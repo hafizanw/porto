@@ -3,7 +3,6 @@
 import { useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import ThemeToggle from "@/components/ui/ThemeToggle";
-import { PreviewButton } from "@/components/ui/PreviewButton";
 
 export default function Navbar({ email }: { email: string }) {
   const [open, setOpen] = useState(false);
@@ -52,7 +51,7 @@ export default function Navbar({ email }: { email: string }) {
           <a href="#home" aria-current="page">Home</a>
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
-          <PreviewButton section="Projects" />
+          <a href="#projects">Projects</a>
           <a href={`mailto:${email}`}>Contact</a>
         </nav>
       </div>

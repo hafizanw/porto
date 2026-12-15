@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { ArrowUpRight, Download, MapPin } from "lucide-react";
-import { PreviewButton } from "@/components/ui/PreviewButton";
 import SocialLinks from "@/components/ui/SocialLinks";
 import { profile } from "@/data/portfolio";
 
@@ -24,9 +23,9 @@ export default function Hero() {
           <MapPin size={17} aria-hidden /> Based in {profile.location}.
         </p>
         <div className="mt-9 flex flex-wrap items-center gap-3 lg:mt-11">
-          <PreviewButton section="Projects" className="flex min-h-12 items-center gap-4 rounded-md bg-foreground px-5 text-[0.9375rem] font-medium text-background hover:opacity-85">
+          <a href="#projects" className="flex min-h-12 items-center gap-4 rounded-md bg-foreground px-5 text-[0.9375rem] font-medium text-background hover:opacity-85">
             View My Work <ArrowUpRight size={18} aria-hidden />
-          </PreviewButton>
+          </a>
           {profile.cv && (
             <a href={profile.cv} download className="flex min-h-12 items-center gap-3 rounded-md border border-border px-4 text-sm font-medium hover:bg-surface">
               Download CV <Download size={17} aria-hidden />

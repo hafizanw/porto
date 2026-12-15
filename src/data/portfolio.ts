@@ -30,6 +30,8 @@ export interface Project {
   title: string;
   category: string;
   description: string;
+  detail: string;
+  placeholder: string;
   technologies: string[];
   image?: string;
   repository?: WebUrl;
@@ -119,6 +121,8 @@ export const techStack = {
 export const projects: Project[] = [
   {
     slug: "laporskuy",
+    placeholder: "/images/projects/feedback.svg",
+    detail: "A student who reports a campus issue needs a way to follow up. LaporSkuy brings the initial complaint and its progress together so students can track the issues they raise.",
     title: "LaporSkuy",
     category: "Web Application",
     description: "A campus complaint management system designed to streamline student feedback, complaint submissions, and issue tracking.",
@@ -126,6 +130,8 @@ export const projects: Project[] = [
   },
   {
     slug: "kulakanku",
+    placeholder: "/images/projects/retail.svg",
+    detail: "Retail staff need to know both what they sell and what remains in stock. Kulakanku brings checkout, product management, and inventory tracking into one application.",
     title: "Kulakanku",
     category: "Point of Sale",
     description: "A point-of-sale and inventory management application designed to simplify retail transactions, product management, and business operations.",
@@ -133,6 +139,8 @@ export const projects: Project[] = [
   },
   {
     slug: "sakubumi",
+    placeholder: "/images/projects/travel.svg",
+    detail: "SakuBumi helps travelers weigh what they want to do against what they can spend. They can explore AI-assisted suggestions while organizing a trip and managing its budget.",
     title: "SakuBumi",
     category: "AI Travel & Budget Planner",
     description: "A travel planning application designed to help users organize trips, manage travel budgets, and explore AI-assisted recommendations.",
@@ -140,6 +148,8 @@ export const projects: Project[] = [
   },
   {
     slug: "indonesian-sentiment-analysis",
+    placeholder: "/images/projects/sentiment.svg",
+    detail: "How well do IndoBERT, IndoRoBERTa, and IndoBERTweet classify sentiment in Indonesian YouTube comments about the closure of the Strait of Hormuz? The study compares the models using class weighting and regularization to address uneven representation across sentiment classes.",
     title: "Indonesian Sentiment Analysis",
     category: "Machine Learning & Research",
     description: "A comparative study of Indonesian Transformer models for sentiment analysis of YouTube comments discussing the closure of the Strait of Hormuz.",

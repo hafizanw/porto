@@ -46,6 +46,18 @@ nav > [aria-current] {
   @apply grid size-11 place-items-center rounded-full hover:bg-surface;
 }
 
+.project-link {
+  @apply inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline;
+}
+
+a.project-link {
+  position: relative;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
